@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cosmoflux</title>
-<meta name="description" content="Chip factories are home to the most complicated machine on this planet&nbsp;– so called EUV lithography. There are solutions to making nanoscale patterns that come from biology. We're adapting those to semiconductor processes to solve the bottleneck of scaling compute.">
+<meta name="description" content="Chip factories are home to the most complicated machine on this planet – so called EUV lithography. There are solutions to making nanoscale patterns that come from biology. We're adapting those to semiconductor processes to solve the bottleneck of scaling compute.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..600,70,1&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="hero.jpg" media="(min-aspect-ratio: 4/5)">
 <link rel="preload" as="image" href="hero-portrait.jpg" media="(max-aspect-ratio: 4/5)">
 <style>
@@ -15,30 +15,34 @@ html, body { margin: 0; height: 100%; }
 body {
   min-height: 100vh;
   min-height: 100svh;
-  background: #f8eedc url("hero.jpg") center 75% / cover no-repeat;
-  color: #22263f;
-  font-family: "Cormorant Garamond", "Garamond", "Times New Roman", serif;
+  background: #ece5d5 url("hero.jpg") 78% 50% / cover no-repeat;
+  color: #2a2416;
+  font-family: "Fraunces", "Times New Roman", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-variation-settings: "SOFT" 70, "WONK" 1;
   -webkit-font-smoothing: antialiased;
 }
 main {
-  position: relative;
   min-height: 100vh;
   min-height: 100svh;
   box-sizing: border-box;
-  padding: 14vh 6vw 0;
+  padding: 15vh 7vw 0;
 }
 p {
   margin: 0;
   max-width: 32ch;
-  font-weight: 500;
-  font-size: clamp(18px, min(2.05vw, 3.5vh), 38px);
-  line-height: 1.42;
-  letter-spacing: 0.005em;
+  font-size: clamp(19px, min(2.05vw, 3.5vh), 36px);
+  line-height: 1.48;
+  letter-spacing: -0.01em;
 }
 @media (max-aspect-ratio: 4/5) {
-  body { background-image: url("hero-portrait.jpg"); }
+  body { background-image: url("hero-portrait.jpg"); background-position: center bottom; }
   main { padding: 12vh 8vw 0; }
-  p { font-size: clamp(19px, 5.4vw, 30px); max-width: none; }
+  p { font-size: clamp(18px, 5.2vw, 28px); max-width: 22em; }
+}
+@media (min-aspect-ratio: 9/16) and (max-aspect-ratio: 4/5) {
+  body { background-size: auto 100%; }
 }
 </style>
 </head>
